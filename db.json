@@ -1,0 +1,212 @@
+{
+    "books": [
+        {
+            "id": 1,
+            "title": "Clean Code",
+            "author": "Robert C. Martin",
+            "category": "Programming",
+            "image": "/assets/clean-code.jpg",
+            "description": "Clean Code teaches developers how to write readable, maintainable, and efficient code. Robert C. Martin shares practical principles, best practices, and real-world examples that help programmers improve software quality and build applications that are easier to understand and maintain."
+        },
+        {
+            "id": 2,
+            "title": "The Pragmatic Programmer",
+            "author": "Andrew Hunt, David Thomas",
+            "category": "Programming",
+            "image": "/assets/The Pragmatic Programmer.jpg",
+            "description": "The Pragmatic Programmer is a timeless guide for software developers. It covers practical techniques, problem-solving skills, and professional habits that help programmers become more productive and write high-quality software."
+        },
+        {
+            "id": 3,
+            "title": "Artificial Intelligence: A Modern Approach",
+            "author": "Stuart Russell, Peter Norvig",
+            "category": "Artificial Intelligence",
+            "image": "/assets/Artificial Intelligence.jpg",
+            "description": "This book is considered the leading textbook in artificial intelligence. It introduces intelligent agents, machine learning, search algorithms, natural language processing, robotics, and many other AI concepts with clear explanations and practical examples."
+        },
+        {
+            "id": 4,
+            "title": "Deep Learning",
+            "author": "Ian Goodfellow",
+            "category": "Artificial Intelligence",
+            "image": "/assets/deepLearning.jpg",
+            "description": "Deep Learning provides a comprehensive introduction to neural networks and modern machine learning techniques. It explains both the mathematical foundations and practical applications of deep learning used in computer vision, speech recognition, and natural language processing."
+        },
+        {
+            "id": 5,
+            "title": "Python Data Science Handbook",
+            "author": "Jake VanderPlas",
+            "category": "Data Science",
+            "image": "/assets/Handbook.jpg",
+            "description": "Python Data Science Handbook is an essential resource for learning data analysis with Python. It covers NumPy, Pandas, Matplotlib, and Scikit-Learn while demonstrating how these libraries can solve real-world data science problems."
+        },
+        {
+            "id": 6,
+            "title": "Hands-On Machine Learning",
+            "author": "Aurélien Géron",
+            "category": "Data Science",
+            "image": "/assets/Hands-On Machine Learning.jpg",
+            "description": "This practical guide teaches machine learning using Scikit-Learn, Keras, and TensorFlow. It combines theory with hands-on projects, making it one of the most popular books for learning modern machine learning techniques."
+        },
+        {
+            "id": 7,
+            "title": "Cybersecurity for Dummies",
+            "author": "Joseph Steinberg",
+            "category": "Cybersecurity",
+            "image": "/assets/Cybersecurity.jpg",
+            "description": "Cybersecurity for Dummies explains the fundamentals of digital security in simple language. It introduces common cyber threats, online privacy, password protection, malware, and best practices for staying safe in today's digital world."
+        },
+        {
+            "id": 8,
+            "title": "The Art of Invisibility",
+            "author": "Kevin Mitnick",
+            "category": "Cybersecurity",
+            "image": "/assets/The Art of Invisibility.jpg",
+            "description": "Written by legendary hacker Kevin Mitnick, this book explores online privacy, digital tracking, and cybersecurity. It provides practical advice on protecting personal information and maintaining anonymity while using the internet."
+        },
+        {
+            "id": 9,
+            "title": "Zero to One",
+            "author": "Peter Thiel",
+            "category": "Business",
+            "image": "/assets/Zero to One.jpg",
+            "description": "Zero to One explores how entrepreneurs can build innovative companies that create entirely new markets instead of competing in existing ones. Peter Thiel shares insights on startups, technology, competition, and long-term business success."
+        },
+        {
+            "id": 10,
+            "title": "The Lean Startup",
+            "author": "Eric Ries",
+            "category": "Business",
+            "image": "/assets/The Lean Startup.jpg",
+            "description": "The Lean Startup introduces a modern approach to building successful businesses through continuous innovation, rapid experimentation, and customer feedback. It teaches entrepreneurs how to reduce risk, validate ideas, and grow startups efficiently."
+        },
+        {
+            "id": 11,
+            "title": "Rich Dad Poor Dad",
+            "author": "Robert Kiyosaki",
+            "category": "Finance",
+            "image": "/assets/Rich Dad Poor Dad.jpg",
+            "description": "Rich Dad Poor Dad challenges traditional beliefs about money, investing, and financial education. Through the contrasting lessons of two father figures, the book explains how financial independence can be achieved by building assets and making smart financial decisions."
+        },
+        {
+            "id": 12,
+            "title": "The Psychology of Money",
+            "author": "Morgan Housel",
+            "category": "Finance",
+            "image": "/assets/The Psychology of Money.jpg",
+            "description": "The Psychology of Money explores how emotions, habits, and personal behavior influence financial decisions. Through engaging stories, Morgan Housel explains that long-term success with money depends more on mindset than technical knowledge."
+        },
+        {
+            "id": 13,
+            "title": "Thinking, Fast and Slow",
+            "author": "Daniel Kahneman",
+            "category": "Psychology",
+            "image": "/assets/Thinking, Fast and Slow.jpg",
+            "description": "Nobel Prize winner Daniel Kahneman explains the two systems that drive human thinking: the fast, intuitive system and the slow, analytical system. The book reveals how cognitive biases affect decision-making in everyday life."
+        },
+        {
+            "id": 14,
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "category": "Psychology",
+            "image": "/assets/Atomic Habits.jpg",
+            "description": "Atomic Habits shows how small, consistent improvements can lead to remarkable long-term results. James Clear provides practical strategies for building good habits, breaking bad ones, and creating systems for lasting personal growth."
+        },
+        {
+            "id": 15,
+            "title": "A Brief History of Time",
+            "author": "Stephen Hawking",
+            "category": "Science",
+            "image": "/assets/A Brief History of Time.jpg",
+            "description": "Stephen Hawking presents complex scientific concepts in an accessible way, exploring black holes, the Big Bang, space, time, and the origins of the universe. It remains one of the most influential popular science books ever written."
+        },
+        {
+            "id": 16,
+            "title": "Sapiens",
+            "author": "Yuval Noah Harari",
+            "category": "History",
+            "image": "/assets/Sapiens.jpg",
+            "description": "Sapiens traces the history of humankind from the emergence of Homo sapiens to the modern age. Yuval Noah Harari examines how biology, culture, economics, and technology shaped civilizations and transformed the world."
+        },
+        {
+            "id": 17,
+            "title": "The 7 Habits of Highly Effective People",
+            "author": "Stephen Covey",
+            "category": "Education",
+            "image": "/assets/The 7 Habits of Highly Effective People.jpg",
+            "description": "Stephen Covey introduces seven timeless principles for personal and professional effectiveness. The book focuses on leadership, communication, productivity, and building meaningful relationships through character-based habits."
+        },
+        {
+            "id": 18,
+            "title": "Why We Sleep",
+            "author": "Matthew Walker",
+            "category": "Health",
+            "image": "/assets/Why We Sleep.jpg",
+            "description": "Why We Sleep explains the vital role of sleep in physical health, mental performance, learning, and emotional well-being. Matthew Walker combines scientific research with practical advice to help readers understand why quality sleep is essential."
+        },
+        {
+            "id": 19,
+            "title": "Meditations",
+            "author": "Marcus Aurelius",
+            "category": "Philosophy",
+            "image": "/assets/Meditations.jpg",
+            "description": "Meditations is a timeless collection of personal reflections written by the Roman emperor Marcus Aurelius. The book explores Stoic philosophy, teaching readers how to develop self-discipline, inner peace, resilience, and wisdom while facing life's challenges."
+        },
+        {
+            "id": 20,
+            "title": "Into the Wild",
+            "author": "Jon Krakauer",
+            "category": "Travel",
+            "image": "/assets/Into the Wild.jpg",
+            "description": "Into the Wild tells the remarkable true story of Christopher McCandless, a young man who abandoned modern society in search of freedom and adventure. Jon Krakauer explores themes of self-discovery, survival, and the relationship between humans and nature."
+        },
+        {
+            "id": 21,
+            "title": "Steve Jobs",
+            "author": "Walter Isaacson",
+            "category": "Biography",
+            "image": "/assets/Walter Isaacso.jpg",
+            "description": "Based on more than forty interviews with Steve Jobs, this biography presents the life of Apple's visionary co-founder. Walter Isaacson explores Jobs' creativity, leadership, personal struggles, and his lasting impact on technology and innovation."
+        },
+        {
+            "id": 22,
+            "title": "1984",
+            "author": "George Orwell",
+            "category": "Fiction",
+            "image": "/assets/1984.jpg",
+            "description": "1984 is a classic dystopian novel that portrays a society controlled by constant surveillance, censorship, and propaganda. George Orwell's masterpiece remains one of the most influential novels about freedom, truth, and political power."
+        },
+        {
+            "id": 23,
+            "title": "The Hobbit",
+            "author": "J.R.R. Tolkien",
+            "category": "Fantasy",
+            "image": "/assets/hobbit.jpg",
+            "description": "The Hobbit follows Bilbo Baggins on an unforgettable adventure with a group of dwarves seeking to reclaim their homeland from the dragon Smaug. Filled with magic, friendship, and courage, it is one of the greatest fantasy novels ever written."
+        },
+        {
+            "id": 24,
+            "title": "Dune",
+            "author": "Frank Herbert",
+            "category": "Science Fiction",
+            "image": "/assets/Dune.jpg",
+            "description": "Dune is an epic science fiction novel set on the desert planet Arrakis, where politics, religion, ecology, and power collide. Frank Herbert's masterpiece is widely regarded as one of the greatest science fiction books of all time."
+        },
+        {
+            "id": 25,
+            "title": "The Da Vinci Code",
+            "author": "Dan Brown",
+            "category": "Mystery",
+            "image": "/assets/The Da Vinci Code.jpg",
+            "description": "The Da Vinci Code is a fast-paced mystery thriller that follows symbologist Robert Langdon as he uncovers hidden secrets buried within famous works of art and historical symbols. The novel combines suspense, history, and puzzles in an unforgettable adventure."
+        },
+        {
+            "id": 26,
+            "title": "Pride and Prejudice",
+            "author": "Jane Austen",
+            "category": "Romance",
+            "image": "/assets/Pride and Prejudice.jpg",
+            "description": "Pride and Prejudice is one of the most beloved romance novels in English literature. Jane Austen tells the story of Elizabeth Bennet and Mr. Darcy, exploring themes of love, social class, family, and personal growth with wit and elegance."
+        }
+    ]
+}
